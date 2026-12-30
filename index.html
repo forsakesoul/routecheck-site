@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; style-src 'self'; script-src 'sha256-irTJ0+J+sgpIB2bZ2yh+XExAp+8dLFyyk12gXp1U6O8=' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/; connect-src 'self'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width"><script>(() => {
+<!DOCTYPE html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self'; style-src 'self'; script-src 'sha256-irTJ0+J+sgpIB2bZ2yh+XExAp+8dLFyyk12gXp1U6O8=' 'sha256-bdCGEMQ9HGE7+Xf8aIz/z+gvaS/bhgeoh7QdBvodCmA=' https://static.cloudflareinsights.com/beacon.min.js https://static.cloudflareinsights.com/beacon.min.js/; connect-src 'self' https://forsakesoul.cc/product-data.json; media-src 'self'"><meta name="referrer" content="no-referrer"><meta name="viewport" content="width=device-width"><script>(() => {
   const key = 'forsakesoul-theme';
   const system = matchMedia('(prefers-color-scheme: dark)');
   let mode = 'auto';
@@ -68,4 +68,92 @@
     }
   });
 })();
-</script><title>RouteCheck · Forsakesoul</title><meta name="description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><link rel="canonical" href="https://routecheck.forsakesoul.cc/"><meta property="og:title" content="RouteCheck"><meta property="og:site_name" content="Forsakesoul"><meta property="og:description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://routecheck.forsakesoul.cc/"><meta property="og:image" content="https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg"><meta property="og:image:alt" content="RouteCheck"><meta name="twitter:title" content="RouteCheck"><meta name="twitter:description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><meta name="twitter:image" content="https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","url":"https://routecheck.forsakesoul.cc/","name":"RouteCheck","description":"对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。","image":"https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg","inLanguage":"zh-CN","author":{"@type":"Person","name":"Forsakesoul","url":"https://forsakesoul.cc/about/"},"applicationCategory":"DeveloperApplication","operatingSystem":"macOS","downloadUrl":"https://forsakesoul.cc/downloads/#routecheck","softwareHelp":"https://forsakesoul.cc/docs/#routecheck","sameAs":"https://github.com/forsakesoul/RouteCheck"}</script><link rel="icon" href="/mark.svg"><link rel="alternate" type="application/rss+xml" title="Forsakesoul" href="https://forsakesoul.cc/rss.xml"><link rel="stylesheet" href="/_astro/Base.x1QWjqVA.css"></head><body><a class="skip" href="#main">跳到正文</a><header><a class="brand" href="https://forsakesoul.cc/"><img src="/mark.svg" alt="" width="32" height="32">Forsakesoul</a><nav><a href="https://forsakesoul.cc/">首页</a><a href="https://forsakesoul.cc/projects/" aria-current="location">产品</a><a href="https://forsakesoul.cc/downloads/">下载</a><a href="https://forsakesoul.cc/docs/">文档</a><a href="https://forsakesoul.cc/blog/">博客</a><a href="https://forsakesoul.cc/about/">关于</a></nav></header><main id="main"><a class="back" href="https://forsakesoul.cc/projects/">← 全部产品</a><section class="detail"><div><small>macOS</small><h1>RouteCheck</h1><p>对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。</p><a class="btn" href="https://forsakesoul.cc/downloads/#routecheck">选择版本下载 ↓</a><a class="git" href="https://forsakesoul.github.io/RouteCheck/">原站 ↗</a><a class="git" href="https://github.com/forsakesoul/RouteCheck">GitHub ↗</a></div><img src="/_astro/routecheck.B3hsuRAD_Z1ytFRa.webp" srcset="/_astro/routecheck.B3hsuRAD_192hpU.webp 600w, /_astro/routecheck.B3hsuRAD_4W7wQ.webp 1080w, /_astro/routecheck.B3hsuRAD_2vTTRo.webp 1440w" alt="RouteCheck 界面中的应用列表、线路地图和检查结果" sizes="(max-width:760px) 88vw, 52vw" loading="eager" fetchpriority="high" decoding="async" width="2000" height="1450"></section><section><h2>同一台 Mac，两个应用走哪条路？</h2><div class="steps"><div><small>01</small><h3>选应用和目标域名</h3><p>分别选中两个应用，输入同一域名，比较命中的规则、DNS 策略和实际连接进程。</p></div><div><small>02</small><h3>核对出口</h3><p>地图按节点名称标注位置。单独授权 Check 后，在基础检查里查看检测站看到的公网出口和耗时。</p></div><div><small>03</small><h3>在另一台 Mac 复用</h3><p>通过 YAML 手动带走线路条件。订阅和凭据留在本机，导入后需要重新核对同名策略组的实际出口。</p></div></div></section><section><h2>文档与阅读</h2><a class="row" href="https://forsakesoul.cc/docs/#routecheck"><b>安装与常见问题</b><span>查看 →</span></a><a class="row" href="https://github.com/forsakesoul/RouteCheck/blob/main/docs/guide.md"><b>使用与迁移指南</b><span>文档 ↗</span></a><a class="row" href="https://github.com/forsakesoul/RouteCheck/blob/main/docs/example.yaml"><b>配置示例</b><span>文档 ↗</span></a><a class="row" href="https://forsakesoul.cc/blog/routecheck/"><b>同一台 Mac 上，终端和桌面应用走的是同一条线路吗？</b><span>博客 →</span></a></section></main><footer><span>© 2026 Forsakesoul</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">辽ICP备2026026516号-1</a><!--email_off--><a href="mailto:lfc060725@gmail.com">联系邮箱 · lfc060725@gmail.com</a><!--/email_off--><a href="https://forsakesoul.cc/rss.xml">RSS</a><a href="https://forsakesoul.cc/privacy/">隐私说明</a><a href="https://github.com/forsakesoul">GitHub ↗</a><label hidden>外观 <select id="theme"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label></footer></body></html>
+</script><title>RouteCheck · Forsakesoul</title><meta name="description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><link rel="canonical" href="https://routecheck.forsakesoul.cc/"><meta property="og:title" content="RouteCheck"><meta property="og:site_name" content="Forsakesoul"><meta property="og:description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><meta property="og:type" content="website"><meta property="og:locale" content="zh_CN"><meta property="og:url" content="https://routecheck.forsakesoul.cc/"><meta property="og:image" content="https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg"><meta property="og:image:alt" content="RouteCheck"><meta name="twitter:title" content="RouteCheck"><meta name="twitter:description" content="对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。"><meta name="twitter:image" content="https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg"><meta name="twitter:card" content="summary_large_image"><script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","url":"https://routecheck.forsakesoul.cc/","name":"RouteCheck","description":"对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。","image":"https://routecheck.forsakesoul.cc/_astro/routecheck.B3hsuRAD_llxDi.jpg","inLanguage":"zh-CN","author":{"@type":"Person","name":"Forsakesoul","url":"https://forsakesoul.cc/about/"},"applicationCategory":"DeveloperApplication","operatingSystem":"macOS","downloadUrl":"https://forsakesoul.cc/downloads/#routecheck","softwareHelp":"https://forsakesoul.cc/docs/#routecheck","sameAs":"https://github.com/forsakesoul/RouteCheck"}</script><link rel="icon" href="/mark.svg"><link rel="alternate" type="application/rss+xml" title="Forsakesoul" href="https://forsakesoul.cc/rss.xml"><link rel="stylesheet" href="/_astro/_slug_.D7pMY3OD.css"><link rel="stylesheet" href="/_astro/Base.x1QWjqVA.css"></head><body><a class="skip" href="#main">跳到正文</a><header><a class="brand" href="https://forsakesoul.cc/"><img src="/mark.svg" alt="" width="32" height="32">Forsakesoul</a><nav><a href="https://forsakesoul.cc/">首页</a><a href="https://forsakesoul.cc/projects/" aria-current="location">产品</a><a href="https://forsakesoul.cc/downloads/">下载</a><a href="https://forsakesoul.cc/docs/">文档</a><a href="https://forsakesoul.cc/blog/">博客</a><a href="https://forsakesoul.cc/about/">关于</a></nav></header><main id="main"><div class="bar" data-product="routecheck"><a class="back" href="https://forsakesoul.cc/projects/">← 全部产品</a></div><section class="detail"><div><small>macOS</small><h1>RouteCheck</h1><p>对照应用的分流规则和实际出口，在地图上看清网络经过的每一跳。</p><small id="revision">v2026.1230.2 · 2026-12-30</small><div><a class="btn" href="https://forsakesoul.cc/downloads/#routecheck"><span>选择版本下载 ↓</span></a><a class="git" href="#film">▶ 演示</a></div></div><img src="/_astro/routecheck.B3hsuRAD_Z1ytFRa.webp" srcset="/_astro/routecheck.B3hsuRAD_192hpU.webp 600w, /_astro/routecheck.B3hsuRAD_4W7wQ.webp 1080w, /_astro/routecheck.B3hsuRAD_2vTTRo.webp 1440w" alt="RouteCheck 界面中的应用列表、线路地图和检查结果" sizes="(max-width:760px) 88vw, 52vw" loading="eager" fetchpriority="high" decoding="async" width="2000" height="1450"></section><section id="demo"><h2>换一条线路，出口会变吗？</h2><p>模拟数据 · 不发送网络请求。选一条路径，比较出口和总耗时。</p><fieldset class="routes"><legend>Claude Code · 总耗时上限 1,500 ms</legend><input type="radio" id="route0" name="route" checked><label for="route0">当前路径</label><div><svg viewBox="0 0 640 430" aria-label="杭州经首尔到美国" role="img"><image href="/_astro/globe.s8oXemZ8.svg" width="640" height="640"></image><path d="M119 212 Q114 176 150 186 Q320 47 524 158" stroke="currentColor" stroke-width="3" stroke-dasharray="8 5" fill="none"></path><circle cx="119" cy="212" r="8" fill="currentColor"></circle><text x="119" y="251" text-anchor="middle" fill="currentColor" font-size="25">杭州</text><circle cx="150" cy="186" r="8" fill="currentColor"></circle><text x="214" y="168" text-anchor="middle" fill="currentColor" font-size="25">首尔</text><circle cx="524" cy="158" r="8" fill="currentColor"></circle><text x="524" y="197" text-anchor="middle" fill="currentColor" font-size="25">美国</text></svg><strong>尚未检查。地图根据节点名称推测位置，实际出口需要单独授权 Check。</strong></div><input type="radio" id="route1" name="route"><label for="route1">新加坡 A</label><div><svg viewBox="0 0 640 430" aria-label="杭州经新加坡到美国" role="img"><image href="/_astro/globe.s8oXemZ8.svg" width="640" height="640"></image><path d="M119 212 Q60 225 108 329 Q320 73 524 158" stroke="currentColor" stroke-width="3" stroke-dasharray="8 5" fill="none"></path><circle cx="119" cy="212" r="8" fill="currentColor"></circle><text x="119" y="251" text-anchor="middle" fill="currentColor" font-size="25">杭州</text><circle cx="108" cy="329" r="8" fill="currentColor"></circle><text x="108" y="368" text-anchor="middle" fill="currentColor" font-size="25">新加坡</text><circle cx="524" cy="158" r="8" fill="currentColor"></circle><text x="524" y="197" text-anchor="middle" fill="currentColor" font-size="25">美国</text></svg><strong>未通过 · 1,800 ms。连接只用了 260 ms，但总耗时超出上限 300 ms。</strong></div><input type="radio" id="route2" name="route"><label for="route2">新加坡 B</label><div><svg viewBox="0 0 640 430" aria-label="杭州经新加坡到美国" role="img"><image href="/_astro/globe.s8oXemZ8.svg" width="640" height="640"></image><path d="M119 212 Q60 225 108 329 Q320 73 524 158" stroke="currentColor" stroke-width="3" stroke-dasharray="8 5" fill="none"></path><circle cx="119" cy="212" r="8" fill="currentColor"></circle><text x="119" y="251" text-anchor="middle" fill="currentColor" font-size="25">杭州</text><circle cx="108" cy="329" r="8" fill="currentColor"></circle><text x="108" y="368" text-anchor="middle" fill="currentColor" font-size="25">新加坡</text><circle cx="524" cy="158" r="8" fill="currentColor"></circle><text x="524" y="197" text-anchor="middle" fill="currentColor" font-size="25">美国</text></svg><strong>通过 · 920 ms。出口和耗时符合预期。实际操作时还需核对摘要，复查后保存到个人副本。</strong></div></fieldset><h3>Claude Code 在哪一步停下了？</h3><p>手动配置可选 Hook 后，打开「预检与连接」，分开查看本机检查、等待锁、出口探测和分流复核的耗时。最近 24 个小时段显示趋势，最近 50 次记录可展开看原因。预检通过只表示允许继续提交。</p><p>更新应用不会覆盖个人 Hook。手动更新模板时保留节点、出口地址和时区。上方产品图使用 v0.0.1 示例配置。</p></section><section id="film"><h2>产品演示</h2><div><div><h3>首尔，就是出口吗？ · 模拟演示 · 52 秒</h3><video controls playsinline poster="/_astro/routecheck.B3hsuRAD.png" preload="none" aria-label="首尔，就是出口吗？ · 模拟演示 · 52 秒" src="/films/RouteCheck.mp4"></video></div></div><small>地图数据来自 Natural Earth。感谢 Mihomo、Go、mygo 与 go-yaml。短片由 motion-use 制作。</small></section><section><h2>同一台 Mac，两个应用走哪条路？</h2><div class="steps"><div><small>01</small><h3>选应用和目标域名</h3><p>分别选中两个应用，输入同一域名，比较命中的规则、DNS 策略和实际连接进程。</p></div><div><small>02</small><h3>核对出口</h3><p>地图按节点名称标注位置。单独授权 Check 后，在基础检查里查看检测站看到的公网出口和耗时。</p></div><div><small>03</small><h3>在另一台 Mac 复用</h3><p>通过 YAML 手动带走线路条件。订阅和凭据留在本机，导入后需要重新核对同名策略组的实际出口。</p></div></div></section><section><h2>版本动态</h2><p id="notes">- Claude Code 预检将 npm 的两项代理查询合并为一次，仍逐项核对。30 秒出口缓存、IPv6 降级条件与拦截规则保持不变。
+- 「预检与连接」显示本地检查、等待锁、出口探测和分流复核耗时，便于区分慢在本机还是网络。
+- 新增最近 24 个小时段的本机汇总，保留最近 50 次详情。新统计从新版 Hook 启用时开始，旧记录仍可查看。升级应用不会覆盖个人 Hook，手动更新模板时请保留节点、出口地址和时区。</p><a class="row" href="https://forsakesoul.cc/changelog/#routecheck">查看更新记录 →</a></section><section id="guide"><h2>文档与阅读</h2><details class="quick"><summary>快速上手</summary><p>1. 打开 RouteCheck，点 允许本次只读导入，选择 Claude。先在地图上对照当前路径和候选路径。</p><p>2. 选一个候选节点，点 预览并检查。核对检测地址后，点 允许本次 Check。</p><p>3. 展开 基础检查 看出口地区和 IP。若只有耗时未通过，先比较实测值和自定义上限。</p><p>全部通过后，可在两分钟内点 应用到副本，确认复查后保存到本机。</p></details><a class="row" href="https://forsakesoul.cc/docs/#routecheck"><b>安装与常见问题</b><span>查看 →</span></a><details class="quick"><summary>项目原文与参考资料</summary><a class="row" href="https://github.com/forsakesoul/RouteCheck/blob/main/docs/guide.md"><b>使用与迁移指南</b><span>文档 ↗</span></a><a class="row" href="https://github.com/forsakesoul/RouteCheck/blob/main/docs/example.yaml"><b>配置示例</b><span>文档 ↗</span></a></details><a class="row" href="https://github.com/forsakesoul/RouteCheck">GitHub · 源码 ↗</a><a class="row" href="https://forsakesoul.cc/blog/routecheck/"><b>同一台 Mac 上，终端和桌面应用走的是同一条线路吗？</b><span>博客 →</span></a></section></main><footer><span>© 2026 Forsakesoul</span><a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">辽ICP备2026026516号-1</a><!--email_off--><a href="mailto:lfc060725@gmail.com">联系邮箱 · lfc060725@gmail.com</a><!--/email_off--><a href="https://forsakesoul.cc/rss.xml">RSS</a><a href="https://forsakesoul.cc/privacy/">隐私说明</a><a href="https://github.com/forsakesoul">GitHub ↗</a><label hidden>外观 <select id="theme"><option value="auto">跟随系统</option><option value="light">浅色</option><option value="dark">深色</option></select></label></footer><script>const product = document.querySelector('[data-product]').dataset.product;
+const directory = document.querySelector('#directory');
+const query = document.querySelector('#skill-query');
+let language;
+
+function switchLanguage() {
+  if (!language || location.hash === '#en' || location.hash === '#zh') {
+    language = /(?:#|-)en$/.test(location.hash) ? 'en' : 'zh';
+  }
+  for (const node of document.querySelectorAll('[data-lang]')) {
+    node.hidden = node.dataset.lang !== language;
+    if (node.hidden) node.querySelectorAll('video').forEach(video => video.pause());
+  }
+  if (directory) filter();
+}
+
+function filter() {
+  const keyword = query.value.trim().toLowerCase();
+  let count = 0;
+  for (const item of directory.children) {
+    const text = item.querySelector('[data-lang="'+language+'"]').textContent;
+    item.hidden = !(item.dataset.skill+' '+text).toLowerCase().includes(keyword);
+    if (!item.hidden) count++;
+  }
+  document.querySelector('#count').textContent = count + ' / ' + directory.children.length;
+  query.placeholder = language === 'en' ? 'Search by name, task or category' : '输入名称、任务或分类，例如「媒体」';
+}
+
+if (directory) {
+  query.addEventListener('input', filter);
+  directory.addEventListener('click', async event => {
+    const button = event.target.closest('button');
+    if (!button) return;
+    const code = button.parentElement.querySelector('code');
+    try {
+      await navigator.clipboard.writeText(code.textContent);
+      button.textContent = language === 'zh' ? '已复制' : 'Copied';
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(code);
+      const selection = getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      button.textContent = language === 'zh' ? '请手动复制' : 'Copy manually';
+    }
+  });
+}
+
+function populate(data) {
+  if (directory) {
+    const cards = data.skills.map(skill => {
+      if (!/^[a-z0-9-]+$/.test(skill.name)) throw Error('Unknown skill');
+      const card = directory.firstElementChild.cloneNode(true);
+      card.dataset.skill = skill.name;
+      card.querySelector('h3').textContent = skill.name;
+      for (const lang of ['zh','en']) {
+        const copy = card.querySelector('[data-lang="'+lang+'"]');
+        copy.querySelector('small').textContent = skill[lang].category;
+        copy.querySelector('p').textContent = skill[lang].description;
+      }
+      card.querySelector('code').textContent = 'npx skills add forsakesoul/awesome-skills --skill '+skill.name;
+      return card;
+    });
+    if (!cards.length) return;
+    directory.replaceChildren(...cards);
+    document.querySelector('#revision').textContent = data.updated;
+    switchLanguage();
+  } else {
+    document.querySelector('#revision').textContent = data.version+' · '+data.published;
+    const latest = data.updates.find(item => item.version === data.version);
+    if (latest?.notes) document.querySelector('#notes').textContent = latest.notes;
+  }
+}
+
+window.addEventListener('hashchange', () => {
+  if (['#en','#zh'].includes(location.hash)) switchLanguage();
+});
+switchLanguage();
+const legacy = location.hash.slice(1).replace(/-(zh|en)$/, '');
+const target = {demo:'film','whats-new':'film',crew:'features',restart:'features',change:'features',compare:'demo',install:directory?'skills':'guide',download:'guide',skills:'skills'}[legacy];
+if (target || legacy.startsWith('cat-')) document.getElementById(target || 'skills')?.scrollIntoView();
+// The exported document is also a usable offline snapshot.
+fetch('https://forsakesoul.cc/product-data.json', {credentials:'omit',redirect:'error'})
+  .then(response => response.ok ? response.json() : null)
+  .then(data => { if (data?.[product]) populate(data[product]); })
+  .catch(() => {});
+</script></body></html>
